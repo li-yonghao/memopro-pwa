@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="MemoPro">
+  <meta name="theme-color" content="#F2F2F7">
+  <meta name="description" content="MemoPro - 专业备忘录应用">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./css/style.css">
+  <title>MemoPro</title>
+</head>
+<body>
+
+  <!-- ========== 主界面 ========== -->
+  <header class="header">
+    <span class="header-title">MemoPro</span>
+    <button class="header-btn search-toggle" title="搜索">🔍</button>
+    <button class="header-btn theme-toggle" title="切换主题">🌙</button>
+    <button class="header-btn more-btn" title="更多">⋯</button>
+  </header>
+
+  <div class="search-bar">
+    <input type="text" class="search-input" placeholder="搜索备忘录...">
+  </div>
+
+  <div class="memo-list"></div>
+
+  <button class="fab" title="新建备忘录">+</button>
+
+  <div class="toast"></div>
+  <div class="dialog-overlay"></div>
+
+  <!-- ========== 编辑器 ========== -->
+  <div class="editor-screen">
+    <div class="editor-header">
+      <button class="header-btn editor-close">←</button>
+      <span style="flex:1;font-size:17px;font-weight:600"></span>
+      <button class="header-btn editor-save" style="color:var(--accent);font-weight:600;">保存</button>
+    </div>
+
+    <input type="text" class="editor-title-input" placeholder="输入标题...">
+
+    <textarea class="editor-content-input" placeholder="输入备忘录内容..." rows="6"></textarea>
+
+    <div class="reminder-section">
+      <div class="reminder-row">
+        <span class="reminder-label">⏰ 时间提醒</span>
+        <button class="toggle reminder-toggle"></button>
+      </div>
+      <div class="reminder-detail">
+        <div class="datetime-picker-row">
+          <span>📅</span>
+          <input type="datetime-local" class="datetime-input">
+        </div>
+        <div class="quick-btns">
+          <button class="quick-btn" data-unit="today18">今天 18:00</button>
+          <button class="quick-btn" data-unit="tomorrow9">明天 9:00</button>
+          <button class="quick-btn" data-offset="1" data-unit="hour">1小时后</button>
+          <button class="quick-btn" data-offset="30" data-unit="min">30分钟后</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

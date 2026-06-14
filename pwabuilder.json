@@ -1,0 +1,40 @@
+{
+  "packageId": "com.memopro.app",
+  "name": "MemoPro",
+  "shortName": "MemoPro",
+  "description": "专业备忘录应用 - iOS & Android",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "display": "standalone",
+  "backgroundColor": "#F2F2F7",
+  "themeColor": "#007AFF",
+  "orientation": "any",
+  "startUrl": "./",
+  "scope": "./",
+  "iconUrl": "./icons/icon-512.png",
+  "maskableIconUrl": "./icons/icon-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "alias": "memopro",
+    "password": "memopro2026",
+    "storePassword": "memopro2026",
+    "fullName": "MemoPro Team",
+    "organization": "MemoPro",
+    "country": "CN"
+  },
+  "android": {
+    "enableNotifications": true,
+    "notificationIcon": "./icons/icon-192.png",
+    "splashScreenDuration": 0,
+    "fallbackType": "customtabs",
+    "permissions": [
+      "android.permission.VIBRATE",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.WAKE_LOCK"
+    ]
+  },
+  "ios": {
+    "statusBarStyle": "default"
+  }
+}
